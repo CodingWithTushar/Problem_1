@@ -1,0 +1,8 @@
+{
+  "files.associations": {
+    "*js": "javascriptreact",
+    "helloWorld.C": "cpp",
+    "starPattern.C": "cpp",
+    "coinProblem.C": "cpp"
+  }
+}
